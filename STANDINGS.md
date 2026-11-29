@@ -13,6 +13,6 @@
 
 ⚠️ **sgupta18** leads by 123.54 but has 1 fewer starter(s) left to play than the teams below — that lead is really worth about 111.54.
 
-_Cushion under 43.2 pts = danger · under 80.3 pts = looking over your shoulder. “Left” is starters still on zero._
+_Cushion under 30.9 pts = danger · under 61.8 pts = looking over your shoulder. “Left” is starters still on zero._
 
 _Chopped: W3-4: legend4ever · W5-6: shreym · W7-8: Go Blue · W9-10: L’Incorruptible Offense_
