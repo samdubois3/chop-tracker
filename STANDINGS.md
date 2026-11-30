@@ -2,14 +2,14 @@
 
 | # | Team | W11 | W12 | Total | Cushion | Left |
 |---|------|----:|----:|------:|--------:|-----:|
-| 1 | 🪓 kanaad | 102.70 | 96.70 | **199.40** | — | 1 |
-| 2 | 👀 peeyush | 115.76 | 129.94 | **245.70** | +46.30 | 0 |
-| 3 | 😎 Bayou Bengals | 145.80 | 114.24 | **260.04** | +60.64 | 0 |
-| 4 | 😎 sgupta18 | 126.74 | 165.62 | **292.36** | +92.96 | 0 |
+| 1 | 🪓 kanaad | 102.70 | 100.10 | **202.80** | — | 1 |
+| 2 | 👀 peeyush | 115.76 | 137.54 | **253.30** | +50.50 | 0 |
+| 3 | 😎 Bayou Bengals | 145.80 | 114.24 | **260.04** | +57.24 | 0 |
+| 4 | 😎 sgupta18 | 126.74 | 169.02 | **295.76** | +92.96 | 0 |
 
-🪓 **kanaad is in line for the guillotine** — needs **46.30** more points to climb out of last.
+🪓 **kanaad is in line for the guillotine** — needs **50.50** more points to climb out of last.
 
-⚠️ **peeyush** leads by 46.30 but has 1 fewer starter(s) left to play than the teams below — that lead is really worth about 34.30.
+⚠️ **peeyush** leads by 50.50 but has 1 fewer starter(s) left to play than the teams below — that lead is really worth about 38.50.
 
 _Cushion under 23.2 pts = danger · under 46.5 pts = looking over your shoulder. “Left” is starters still on zero._
 
