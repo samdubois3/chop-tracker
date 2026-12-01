@@ -3,7 +3,7 @@
     "league_name": "\ud83e\ude93 Once Upon a Time in Columbus",
     "season": "2026",
     "total_rosters": 8,
-    "generated_at": "2026-12-01T02:00:23+00:00"
+    "generated_at": "2026-12-01T02:30:19+00:00"
   },
   "board": {
     "phase": "chop",
@@ -17,10 +17,10 @@
     "window_over": false,
     "clock_phase": "B_LATE",
     "bands": [
-      10.7,
+      10.6,
       22.2
     ],
-    "spread": 88.86,
+    "spread": 88.66,
     "teams_scored": 4,
     "pending_known": true,
     "holding": false,
@@ -28,17 +28,17 @@
     "chopped_team": null,
     "labels_live": true,
     "safety_line": 256.2,
-    "lowest": 206.9,
+    "lowest": 207.1,
     "rows": [
       {
         "rank": 1,
         "roster_id": 6,
         "team": "kanaad",
         "week_a": 102.7,
-        "week_b": 104.2,
-        "total": 206.9,
+        "week_b": 104.4,
+        "total": 207.1,
         "above_chop": 0.0,
-        "needs": 49.3,
+        "needs": 49.1,
         "pending": 0,
         "cushion_adjusted": 0.0,
         "outplayed_by": 0,
@@ -56,10 +56,10 @@
         "week_a": 115.76,
         "week_b": 140.44,
         "total": 256.2,
-        "above_chop": 49.3,
+        "above_chop": 49.1,
         "needs": null,
         "pending": 0,
-        "cushion_adjusted": 49.3,
+        "cushion_adjusted": 49.1,
         "outplayed_by": 0,
         "zone": {
           "key": "safe",
@@ -75,10 +75,10 @@
         "week_a": 145.8,
         "week_b": 126.04,
         "total": 271.84,
-        "above_chop": 64.94,
+        "above_chop": 64.74,
         "needs": null,
         "pending": 0,
-        "cushion_adjusted": 64.94,
+        "cushion_adjusted": 64.74,
         "outplayed_by": 0,
         "zone": {
           "key": "safe",
@@ -94,10 +94,10 @@
         "week_a": 126.74,
         "week_b": 169.02,
         "total": 295.76,
-        "above_chop": 88.86,
+        "above_chop": 88.66,
         "needs": null,
         "pending": 0,
-        "cushion_adjusted": 88.86,
+        "cushion_adjusted": 88.66,
         "outplayed_by": 0,
         "zone": {
           "key": "safe",
