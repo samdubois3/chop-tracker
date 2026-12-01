@@ -3,7 +3,7 @@
     "league_name": "\ud83e\ude93 Once Upon a Time in Columbus",
     "season": "2026",
     "total_rosters": 8,
-    "generated_at": "2026-12-01T05:00:29+00:00"
+    "generated_at": "2026-12-01T05:30:16+00:00"
   },
   "board": {
     "phase": "chop",
@@ -12,9 +12,9 @@
       12
     ],
     "is_final": false,
-    "current_week": 12,
+    "current_week": 13,
     "week_a_done": true,
-    "window_over": false,
+    "window_over": true,
     "clock_phase": "B_PRE",
     "bands": [
       26.1,
@@ -22,10 +22,10 @@
     ],
     "spread": 65.26,
     "teams_scored": 4,
-    "pending_known": true,
-    "holding": false,
-    "chopped_roster_id": null,
-    "chopped_team": null,
+    "pending_known": false,
+    "holding": true,
+    "chopped_roster_id": 6,
+    "chopped_team": "kanaad",
     "labels_live": true,
     "safety_line": 256.2,
     "lowest": 230.5,
@@ -39,12 +39,12 @@
         "total": 230.5,
         "above_chop": 0.0,
         "needs": 25.7,
-        "pending": 0,
+        "pending": null,
         "cushion_adjusted": 0.0,
         "outplayed_by": 0,
         "zone": {
-          "key": "guillotine",
-          "label": "IN LINE FOR THE GUILLOTINE",
+          "key": "chopped",
+          "label": "CHOPPED",
           "emoji": "\ud83e\ude93",
           "color": "red"
         }
@@ -58,14 +58,14 @@
         "total": 256.2,
         "above_chop": 25.7,
         "needs": null,
-        "pending": 0,
+        "pending": null,
         "cushion_adjusted": 25.7,
         "outplayed_by": 0,
         "zone": {
-          "key": "danger",
-          "label": "DANGER ZONE",
-          "emoji": "\ud83d\ude30",
-          "color": "yellow"
+          "key": "survived",
+          "label": "SURVIVED",
+          "emoji": "\u2705",
+          "color": "green"
         }
       },
       {
@@ -77,14 +77,14 @@
         "total": 271.84,
         "above_chop": 41.34,
         "needs": null,
-        "pending": 0,
+        "pending": null,
         "cushion_adjusted": 41.34,
         "outplayed_by": 0,
         "zone": {
-          "key": "watch",
-          "label": "LOOKING OVER YOUR SHOULDER",
-          "emoji": "\ud83d\udc40",
-          "color": "yellow"
+          "key": "survived",
+          "label": "SURVIVED",
+          "emoji": "\u2705",
+          "color": "green"
         }
       },
       {
@@ -96,13 +96,13 @@
         "total": 295.76,
         "above_chop": 65.26,
         "needs": null,
-        "pending": 0,
+        "pending": null,
         "cushion_adjusted": 65.26,
         "outplayed_by": 0,
         "zone": {
-          "key": "safe",
-          "label": "LOOKING SAFE",
-          "emoji": "\ud83d\ude0e",
+          "key": "survived",
+          "label": "SURVIVED",
+          "emoji": "\u2705",
           "color": "green"
         }
       }
@@ -181,6 +181,22 @@
       "chopped": 1,
       "champion": null,
       "chopped_name": "L\u2019Incorruptible Offense",
+      "champion_name": null
+    },
+    {
+      "window": [
+        11,
+        12
+      ],
+      "totals": {
+        "3": 295.76,
+        "4": 271.84,
+        "6": 230.5,
+        "7": 256.2
+      },
+      "chopped": 6,
+      "champion": null,
+      "chopped_name": "kanaad",
       "champion_name": null
     }
   ]
