@@ -1,7 +1,9 @@
 🪓 Weeks 11+12 · 4 alive
-as of Mon 11:30pm ET
+as of Tue 12:00am ET
 
 GUILLOTINE  kanaad  230.50
    needs 25.70 to pass peeyush
+
+DANGER  peeyush  256.20  (+25.70)
 
 Board → https://samdubois3.github.io/chop-tracker/
