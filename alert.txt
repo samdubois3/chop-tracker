@@ -1,7 +1,7 @@
 🪓 Weeks 11+12 · 4 alive
-as of Mon 8:30pm ET
+as of Mon 9:00pm ET
 
-GUILLOTINE  kanaad  203.10
-   needs 53.10 to pass peeyush
+GUILLOTINE  kanaad  206.90
+   needs 49.30 to pass peeyush
 
 Board → https://samdubois3.github.io/chop-tracker/
