@@ -794,7 +794,14 @@ def build_board(cache, res, current_week):
 
     order = sorted(survivors, key=lambda r: (totals[r], res["names"].get(r, "")))
     lowest = totals[order[0]]
-    is_final_window = window is WINDOWS[-1]
+    # NOT WINDOWS[-1] any more. This used to read `window is WINDOWS[-1]`,
+    # which was right when the championship was the last entry in WINDOWS. The
+    # Gulag restructure moved the championship out to its own constant, so
+    # WINDOWS[-1] became (13, 14) - the final CHOP window - and this function
+    # started labelling it a championship. The renderers then asked a chop row
+    # for a `bonus` field it has never had and every run died with KeyError.
+    # build_board now only ever builds chop windows; the championship has
+    # build_championship_board and the Gulag has build_gulag_board.
     phase = window_phase(current_week, window)
     highest = totals[order[-1]]
     spread = round(highest - lowest, 2)
@@ -845,9 +852,7 @@ def build_board(cache, res, current_week):
         rows[-1]["pending"] = pending.get(rid)
         rows[-1]["cushion_adjusted"] = adjusted
         rows[-1]["outplayed_by"] = deficit
-        if is_final_window:
-            key = "leader" if i == len(order) - 1 else "trailing"
-        elif window_over:
+        if window_over:
             key = "chopped" if rid == chopped_rid else "survived"
         else:
             key = zone_for(i + 1, adjusted, bands, labels_live)
@@ -860,9 +865,9 @@ def build_board(cache, res, current_week):
         }
 
     return {
-        "phase": "championship" if is_final_window else "chop",
+        "phase": "chop",
         "window": window,
-        "is_final": is_final_window,
+        "is_final": False,
         "current_week": current_week,
         "week_a_done": current_week > a,
         "window_over": window_over,
