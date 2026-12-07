@@ -3,7 +3,7 @@
     "league_name": "\ud83e\ude93 Once Upon a Time in Columbus",
     "season": "2026",
     "total_rosters": 8,
-    "generated_at": "2026-12-07T00:30:17+00:00"
+    "generated_at": "2026-12-07T00:50:55+00:00"
   },
   "board": {
     "phase": "chop",
@@ -20,7 +20,7 @@
       22.0,
       44.0
     ],
-    "spread": 30.54,
+    "spread": 30.64,
     "teams_scored": 3,
     "pending_known": true,
     "holding": false,
@@ -28,17 +28,17 @@
     "chopped_team": null,
     "labels_live": true,
     "safety_line": 116.28,
-    "lowest": 96.5,
+    "lowest": 96.4,
     "rows": [
       {
         "rank": 1,
         "roster_id": 3,
         "team": "sgupta18",
-        "week_a": 96.5,
+        "week_a": 96.4,
         "week_b": 0.0,
-        "total": 96.5,
+        "total": 96.4,
         "above_chop": 0.0,
-        "needs": 19.78,
+        "needs": 19.88,
         "pending": 2,
         "cushion_adjusted": 0.0,
         "outplayed_by": 0,
@@ -56,10 +56,10 @@
         "week_a": 116.28,
         "week_b": 0.0,
         "total": 116.28,
-        "above_chop": 19.78,
+        "above_chop": 19.88,
         "needs": null,
         "pending": 2,
-        "cushion_adjusted": 19.78,
+        "cushion_adjusted": 19.88,
         "outplayed_by": 0,
         "zone": {
           "key": "danger",
@@ -75,10 +75,10 @@
         "week_a": 127.04,
         "week_b": 0.0,
         "total": 127.04,
-        "above_chop": 30.54,
+        "above_chop": 30.64,
         "needs": null,
         "pending": 0,
-        "cushion_adjusted": 6.54,
+        "cushion_adjusted": 6.64,
         "outplayed_by": 2,
         "zone": {
           "key": "danger",
