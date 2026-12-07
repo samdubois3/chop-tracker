@@ -10,6 +10,6 @@
 
 ⚠️ **Bayou Bengals** leads by 15.42 but has 1 fewer starter(s) left to play than the teams below — that lead is really worth about 3.42.
 
-_Cushion under 22.0 pts = danger · under 44.0 pts = looking over your shoulder. “Left” is starters still on zero._
+_Cushion under 20.0 pts = danger · under 40.0 pts = looking over your shoulder. “Left” is starters still on zero._
 
 _Chopped: W3-4: legend4ever · W5-6: shreym · W7-8: Go Blue · W9-10: L’Incorruptible Offense · W11-12: kanaad_
