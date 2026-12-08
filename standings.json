@@ -3,88 +3,107 @@
     "league_name": "\ud83e\ude93 Once Upon a Time in Columbus",
     "season": "2026",
     "total_rosters": 8,
-    "generated_at": "2026-12-08T04:30:16+00:00"
+    "generated_at": "2026-12-08T05:00:23+00:00"
   },
   "board": {
     "phase": "chop",
     "window": [
-      13,
-      14
+      11,
+      12
     ],
     "is_final": false,
     "current_week": 13,
-    "week_a_done": false,
-    "window_over": false,
-    "clock_phase": "A_LATE",
+    "week_a_done": true,
+    "window_over": true,
+    "clock_phase": "B_PRE",
     "bands": [
-      20.0,
-      40.0
+      26.1,
+      45.7
     ],
-    "spread": 24.46,
-    "teams_scored": 3,
-    "pending_known": true,
-    "holding": false,
-    "chopped_roster_id": null,
-    "chopped_team": null,
+    "spread": 65.26,
+    "teams_scored": 4,
+    "pending_known": false,
+    "holding": true,
+    "chopped_roster_id": 6,
+    "chopped_team": "kanaad",
     "labels_live": true,
-    "safety_line": 125.14,
-    "lowest": 113.92,
+    "safety_line": 256.2,
+    "lowest": 230.5,
     "rows": [
       {
         "rank": 1,
-        "roster_id": 3,
-        "team": "sgupta18",
-        "week_a": 113.92,
-        "week_b": 0.0,
-        "total": 113.92,
+        "roster_id": 6,
+        "team": "kanaad",
+        "week_a": 102.7,
+        "week_b": 127.8,
+        "total": 230.5,
         "above_chop": 0.0,
-        "needs": 11.22,
-        "pending": 0,
+        "needs": 25.7,
+        "pending": null,
         "cushion_adjusted": 0.0,
         "outplayed_by": 0,
         "zone": {
-          "key": "guillotine",
-          "label": "IN LINE FOR THE GUILLOTINE",
+          "key": "chopped",
+          "label": "CHOPPED",
           "emoji": "\ud83e\ude93",
           "color": "red"
         }
       },
       {
         "rank": 2,
-        "roster_id": 4,
-        "team": "Bayou Bengals",
-        "week_a": 125.14,
-        "week_b": 0.0,
-        "total": 125.14,
-        "above_chop": 11.22,
+        "roster_id": 7,
+        "team": "peeyush",
+        "week_a": 115.76,
+        "week_b": 140.44,
+        "total": 256.2,
+        "above_chop": 25.7,
         "needs": null,
-        "pending": 0,
-        "cushion_adjusted": 11.22,
+        "pending": null,
+        "cushion_adjusted": 25.7,
         "outplayed_by": 0,
         "zone": {
-          "key": "danger",
-          "label": "DANGER ZONE",
-          "emoji": "\ud83d\ude30",
-          "color": "yellow"
+          "key": "survived",
+          "label": "SURVIVED",
+          "emoji": "\u2705",
+          "color": "green"
         }
       },
       {
         "rank": 3,
-        "roster_id": 7,
-        "team": "peeyush",
-        "week_a": 138.38,
-        "week_b": 0.0,
-        "total": 138.38,
-        "above_chop": 24.46,
+        "roster_id": 4,
+        "team": "Bayou Bengals",
+        "week_a": 145.8,
+        "week_b": 126.04,
+        "total": 271.84,
+        "above_chop": 41.34,
         "needs": null,
-        "pending": 0,
-        "cushion_adjusted": 24.46,
+        "pending": null,
+        "cushion_adjusted": 41.34,
         "outplayed_by": 0,
         "zone": {
-          "key": "watch",
-          "label": "LOOKING OVER YOUR SHOULDER",
-          "emoji": "\ud83d\udc40",
-          "color": "yellow"
+          "key": "survived",
+          "label": "SURVIVED",
+          "emoji": "\u2705",
+          "color": "green"
+        }
+      },
+      {
+        "rank": 4,
+        "roster_id": 3,
+        "team": "sgupta18",
+        "week_a": 126.74,
+        "week_b": 169.02,
+        "total": 295.76,
+        "above_chop": 65.26,
+        "needs": null,
+        "pending": null,
+        "cushion_adjusted": 65.26,
+        "outplayed_by": 0,
+        "zone": {
+          "key": "survived",
+          "label": "SURVIVED",
+          "emoji": "\u2705",
+          "color": "green"
         }
       }
     ]

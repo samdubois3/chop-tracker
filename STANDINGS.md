@@ -1,13 +1,14 @@
-**CHOP WINDOW — Weeks 13+14** · 3 alive · lowest total goes home
+**FINAL — Weeks 11+12**
 
-| # | Team | W13 | W14 | Total | Cushion | Left |
-|---|------|----:|----:|------:|--------:|-----:|
-| 1 | 🪓 sgupta18 | 113.92 | 0.00 | **113.92** | — | 0 |
-| 2 | 😰 Bayou Bengals | 125.14 | 0.00 | **125.14** | +11.22 | 0 |
-| 3 | 👀 peeyush | 138.38 | 0.00 | **138.38** | +24.46 | 0 |
+| # | Team | W11 | W12 | Total | Cushion |
+|---|------|----:|----:|------:|--------:|
+| 1 | 🪓 kanaad | 102.70 | 127.80 | **230.50** | — |
+| 2 | ✅ peeyush | 115.76 | 140.44 | **256.20** | +25.70 |
+| 3 | ✅ Bayou Bengals | 145.80 | 126.04 | **271.84** | +41.34 |
+| 4 | ✅ sgupta18 | 126.74 | 169.02 | **295.76** | +65.26 |
 
-🪓 **sgupta18 is in line for the guillotine** — needs **11.22** more points to climb out of last.
+🪓 **kanaad is chopped.**
 
-_Cushion under 20.0 pts = danger · under 40.0 pts = looking over your shoulder. “Left” is starters still on zero._
+_Showing the closed window until Wednesday 3am ET. Stat corrections can still move this._
 
 _Chopped: W3-4: legend4ever · W5-6: shreym · W7-8: Go Blue · W9-10: L’Incorruptible Offense · W11-12: kanaad_
