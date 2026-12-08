@@ -1,9 +1,9 @@
 🪓 Weeks 13+14 · 3 alive
-as of Mon 10:00pm ET
+as of Mon 10:30pm ET
 
-GUILLOTINE  sgupta18  111.02
-   needs 14.12 to pass Bayou Bengals
+GUILLOTINE  sgupta18  113.92
+   needs 11.22 to pass Bayou Bengals
 
-DANGER  Bayou Bengals  125.14  (+14.12)
+DANGER  Bayou Bengals  125.14  (+11.22)
 
 Board → https://samdubois3.github.io/chop-tracker/
