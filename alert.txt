@@ -1,11 +1,9 @@
 🪓 Weeks 13+14 · 3 alive
-as of Mon 8:00pm ET
+as of Mon 8:30pm ET
 
-GUILLOTINE  sgupta18  109.72
-   needs 10.26 to pass peeyush
-   1 starter(s) still to play
+GUILLOTINE  sgupta18  111.02
+   needs 14.12 to pass Bayou Bengals
 
-DANGER  peeyush  119.98  (+10.26)
-DANGER  Bayou Bengals  125.14  (+15.42)  — 1 fewer left to play
+DANGER  Bayou Bengals  125.14  (+14.12)
 
 Board → https://samdubois3.github.io/chop-tracker/
