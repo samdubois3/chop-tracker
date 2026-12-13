@@ -3,7 +3,7 @@
     "league_name": "\ud83e\ude93 Once Upon a Time in Columbus",
     "season": "2026",
     "total_rosters": 8,
-    "generated_at": "2026-12-13T21:30:19+00:00"
+    "generated_at": "2026-12-13T22:00:21+00:00"
   },
   "board": {
     "phase": "chop",
@@ -20,7 +20,7 @@
       12.0,
       24.0
     ],
-    "spread": 33.34,
+    "spread": 40.74,
     "teams_scored": 3,
     "pending_known": true,
     "holding": false,
@@ -28,18 +28,18 @@
     "chopped_team": null,
     "labels_live": true,
     "safety_line": 219.88,
-    "lowest": 189.48,
+    "lowest": 189.88,
     "rows": [
       {
         "rank": 1,
         "roster_id": 7,
         "team": "peeyush",
         "week_a": 138.38,
-        "week_b": 51.1,
-        "total": 189.48,
+        "week_b": 51.5,
+        "total": 189.88,
         "above_chop": 0.0,
-        "needs": 30.4,
-        "pending": 4,
+        "needs": 30.0,
+        "pending": 3,
         "cushion_adjusted": 0.0,
         "outplayed_by": 0,
         "zone": {
@@ -56,10 +56,10 @@
         "week_a": 113.92,
         "week_b": 105.96,
         "total": 219.88,
-        "above_chop": 30.4,
+        "above_chop": 30.0,
         "needs": null,
-        "pending": 1,
-        "cushion_adjusted": -5.6,
+        "pending": 0,
+        "cushion_adjusted": -6.0,
         "outplayed_by": 3,
         "zone": {
           "key": "danger",
@@ -73,12 +73,12 @@
         "roster_id": 4,
         "team": "Bayou Bengals",
         "week_a": 125.14,
-        "week_b": 97.68,
-        "total": 222.82,
-        "above_chop": 33.34,
+        "week_b": 105.48,
+        "total": 230.62,
+        "above_chop": 40.74,
         "needs": null,
-        "pending": 2,
-        "cushion_adjusted": 33.34,
+        "pending": 1,
+        "cushion_adjusted": 40.74,
         "outplayed_by": 0,
         "zone": {
           "key": "safe",
