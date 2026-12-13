@@ -1,10 +1,10 @@
 🪓 Weeks 13+14 · 3 alive
-as of Sun 3:00pm ET
+as of Sun 3:30pm ET
 
-GUILLOTINE  peeyush  172.58
-   needs 32.54 to pass sgupta18
+GUILLOTINE  peeyush  177.48
+   needs 36.80 to pass sgupta18
    5 starter(s) still to play
 
-DANGER  sgupta18  205.12  (+32.54)  — 4 fewer left to play
+DANGER  sgupta18  214.28  (+36.80)  — 4 fewer left to play
 
 Board → https://samdubois3.github.io/chop-tracker/
