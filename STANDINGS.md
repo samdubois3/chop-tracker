@@ -2,11 +2,15 @@
 
 | # | Team | W13 | W14 | Total | Cushion | Left |
 |---|------|----:|----:|------:|--------:|-----:|
-| 1 | 🪓 sgupta18 | 113.92 | 11.80 | **125.72** | — | 8 |
-| 2 | 😰 Bayou Bengals | 125.14 | 6.70 | **131.84** | +6.12 | 8 |
-| 3 | 😎 peeyush | 138.38 | 14.00 | **152.38** | +26.66 | 8 |
+| 1 | 🪓 peeyush | 138.38 | 19.00 | **157.38** | — | 5 |
+| 2 | 😰 Bayou Bengals | 125.14 | 36.34 | **161.48** | +4.10 | 2 |
+| 3 | 😰 sgupta18 | 113.92 | 48.64 | **162.56** | +5.18 | 1 |
 
-🪓 **sgupta18 is in line for the guillotine** — needs **6.12** more points to climb out of last.
+🪓 **peeyush is in line for the guillotine** — needs **4.10** more points to climb out of last.
+
+⚠️ **Bayou Bengals** leads by 4.10 but has 3 fewer starter(s) left to play than the teams below — that lead does not cover it.
+
+⚠️ **sgupta18** leads by 5.18 but has 1 fewer starter(s) left to play than the teams below — that lead does not cover it.
 
 _Cushion under 12.0 pts = danger · under 24.0 pts = looking over your shoulder. “Left” is starters still on zero._
 
