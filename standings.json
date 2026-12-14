@@ -3,7 +3,7 @@
     "league_name": "\ud83e\ude93 Once Upon a Time in Columbus",
     "season": "2026",
     "total_rosters": 8,
-    "generated_at": "2026-12-13T23:30:19+00:00"
+    "generated_at": "2026-12-14T00:00:25+00:00"
   },
   "board": {
     "phase": "chop",
@@ -20,25 +20,25 @@
       12.0,
       24.0
     ],
-    "spread": 28.3,
+    "spread": 36.3,
     "teams_scored": 3,
     "pending_known": true,
     "holding": false,
     "chopped_roster_id": null,
     "chopped_team": null,
     "labels_live": true,
-    "safety_line": 230.62,
-    "lowest": 204.48,
+    "safety_line": 232.32,
+    "lowest": 206.78,
     "rows": [
       {
         "rank": 1,
         "roster_id": 7,
         "team": "peeyush",
         "week_a": 138.38,
-        "week_b": 66.1,
-        "total": 204.48,
+        "week_b": 68.4,
+        "total": 206.78,
         "above_chop": 0.0,
-        "needs": 26.14,
+        "needs": 25.54,
         "pending": 3,
         "cushion_adjusted": 0.0,
         "outplayed_by": 0,
@@ -54,12 +54,12 @@
         "roster_id": 4,
         "team": "Bayou Bengals",
         "week_a": 125.14,
-        "week_b": 105.48,
-        "total": 230.62,
-        "above_chop": 26.14,
+        "week_b": 107.18,
+        "total": 232.32,
+        "above_chop": 25.54,
         "needs": null,
         "pending": 1,
-        "cushion_adjusted": 2.14,
+        "cushion_adjusted": 1.54,
         "outplayed_by": 2,
         "zone": {
           "key": "danger",
@@ -73,18 +73,18 @@
         "roster_id": 3,
         "team": "sgupta18",
         "week_a": 113.92,
-        "week_b": 118.86,
-        "total": 232.78,
-        "above_chop": 28.3,
+        "week_b": 129.16,
+        "total": 243.08,
+        "above_chop": 36.3,
         "needs": null,
         "pending": 0,
-        "cushion_adjusted": 16.3,
+        "cushion_adjusted": 24.3,
         "outplayed_by": 1,
         "zone": {
-          "key": "watch",
-          "label": "LOOKING OVER YOUR SHOULDER",
-          "emoji": "\ud83d\udc40",
-          "color": "yellow"
+          "key": "safe",
+          "label": "LOOKING SAFE",
+          "emoji": "\ud83d\ude0e",
+          "color": "green"
         }
       }
     ]
