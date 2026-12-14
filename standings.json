@@ -3,7 +3,7 @@
     "league_name": "\ud83e\ude93 Once Upon a Time in Columbus",
     "season": "2026",
     "total_rosters": 8,
-    "generated_at": "2026-12-14T03:30:25+00:00"
+    "generated_at": "2026-12-14T04:00:21+00:00"
   },
   "board": {
     "phase": "chop",
@@ -20,25 +20,25 @@
       12.0,
       24.0
     ],
-    "spread": 17.36,
+    "spread": 24.82,
     "teams_scored": 3,
     "pending_known": true,
     "holding": false,
     "chopped_roster_id": null,
     "chopped_team": null,
     "labels_live": true,
-    "safety_line": 249.14,
-    "lowest": 241.12,
+    "safety_line": 258.48,
+    "lowest": 243.52,
     "rows": [
       {
         "rank": 1,
         "roster_id": 4,
         "team": "Bayou Bengals",
         "week_a": 125.14,
-        "week_b": 115.98,
-        "total": 241.12,
+        "week_b": 118.38,
+        "total": 243.52,
         "above_chop": 0.0,
-        "needs": 8.02,
+        "needs": 14.96,
         "pending": 0,
         "cushion_adjusted": 0.0,
         "outplayed_by": 0,
@@ -51,40 +51,40 @@
       },
       {
         "rank": 2,
-        "roster_id": 7,
-        "team": "peeyush",
-        "week_a": 138.38,
-        "week_b": 110.76,
-        "total": 249.14,
-        "above_chop": 8.02,
-        "needs": null,
-        "pending": 0,
-        "cushion_adjusted": 8.02,
-        "outplayed_by": 0,
-        "zone": {
-          "key": "danger",
-          "label": "DANGER ZONE",
-          "emoji": "\ud83d\ude30",
-          "color": "yellow"
-        }
-      },
-      {
-        "rank": 3,
         "roster_id": 3,
         "team": "sgupta18",
         "week_a": 113.92,
         "week_b": 144.56,
         "total": 258.48,
-        "above_chop": 17.36,
+        "above_chop": 14.96,
         "needs": null,
         "pending": 0,
-        "cushion_adjusted": 17.36,
+        "cushion_adjusted": 14.96,
         "outplayed_by": 0,
         "zone": {
           "key": "watch",
           "label": "LOOKING OVER YOUR SHOULDER",
           "emoji": "\ud83d\udc40",
           "color": "yellow"
+        }
+      },
+      {
+        "rank": 3,
+        "roster_id": 7,
+        "team": "peeyush",
+        "week_a": 138.38,
+        "week_b": 129.96,
+        "total": 268.34,
+        "above_chop": 24.82,
+        "needs": null,
+        "pending": 0,
+        "cushion_adjusted": 24.82,
+        "outplayed_by": 0,
+        "zone": {
+          "key": "safe",
+          "label": "LOOKING SAFE",
+          "emoji": "\ud83d\ude0e",
+          "color": "green"
         }
       }
     ]
