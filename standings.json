@@ -3,7 +3,7 @@
     "league_name": "\ud83e\ude93 Once Upon a Time in Columbus",
     "season": "2026",
     "total_rosters": 8,
-    "generated_at": "2026-12-14T01:30:20+00:00"
+    "generated_at": "2026-12-14T02:00:19+00:00"
   },
   "board": {
     "phase": "chop",
@@ -17,29 +17,29 @@
     "window_over": false,
     "clock_phase": "B_SUN",
     "bands": [
-      13.0,
-      26.0
+      12.0,
+      24.0
     ],
-    "spread": 51.96,
+    "spread": 35.02,
     "teams_scored": 3,
     "pending_known": true,
     "holding": false,
     "chopped_roster_id": null,
     "chopped_team": null,
     "labels_live": true,
-    "safety_line": 232.32,
-    "lowest": 206.52,
+    "safety_line": 234.62,
+    "lowest": 223.46,
     "rows": [
       {
         "rank": 1,
         "roster_id": 7,
         "team": "peeyush",
         "week_a": 138.38,
-        "week_b": 68.14,
-        "total": 206.52,
+        "week_b": 85.08,
+        "total": 223.46,
         "above_chop": 0.0,
-        "needs": 25.8,
-        "pending": 1,
+        "needs": 11.16,
+        "pending": 0,
         "cushion_adjusted": 0.0,
         "outplayed_by": 0,
         "zone": {
@@ -54,17 +54,17 @@
         "roster_id": 4,
         "team": "Bayou Bengals",
         "week_a": 125.14,
-        "week_b": 107.18,
-        "total": 232.32,
-        "above_chop": 25.8,
+        "week_b": 109.48,
+        "total": 234.62,
+        "above_chop": 11.16,
         "needs": null,
-        "pending": 1,
-        "cushion_adjusted": 25.8,
+        "pending": 0,
+        "cushion_adjusted": 11.16,
         "outplayed_by": 0,
         "zone": {
-          "key": "watch",
-          "label": "LOOKING OVER YOUR SHOULDER",
-          "emoji": "\ud83d\udc40",
+          "key": "danger",
+          "label": "DANGER ZONE",
+          "emoji": "\ud83d\ude30",
           "color": "yellow"
         }
       },
@@ -75,11 +75,11 @@
         "week_a": 113.92,
         "week_b": 144.56,
         "total": 258.48,
-        "above_chop": 51.96,
+        "above_chop": 35.02,
         "needs": null,
         "pending": 0,
-        "cushion_adjusted": 39.96,
-        "outplayed_by": 1,
+        "cushion_adjusted": 35.02,
+        "outplayed_by": 0,
         "zone": {
           "key": "safe",
           "label": "LOOKING SAFE",
