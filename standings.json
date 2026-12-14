@@ -3,7 +3,7 @@
     "league_name": "\ud83e\ude93 Once Upon a Time in Columbus",
     "season": "2026",
     "total_rosters": 8,
-    "generated_at": "2026-12-14T04:00:21+00:00"
+    "generated_at": "2026-12-14T04:30:23+00:00"
   },
   "board": {
     "phase": "chop",
@@ -15,12 +15,12 @@
     "current_week": 14,
     "week_a_done": true,
     "window_over": false,
-    "clock_phase": "B_SUN",
+    "clock_phase": "B_LATE",
     "bands": [
-      12.0,
-      24.0
+      6.0,
+      12.0
     ],
-    "spread": 24.82,
+    "spread": 45.34,
     "teams_scored": 3,
     "pending_known": true,
     "holding": false,
@@ -28,17 +28,17 @@
     "chopped_team": null,
     "labels_live": true,
     "safety_line": 258.48,
-    "lowest": 243.52,
+    "lowest": 246.12,
     "rows": [
       {
         "rank": 1,
         "roster_id": 4,
         "team": "Bayou Bengals",
         "week_a": 125.14,
-        "week_b": 118.38,
-        "total": 243.52,
+        "week_b": 120.98,
+        "total": 246.12,
         "above_chop": 0.0,
-        "needs": 14.96,
+        "needs": 12.36,
         "pending": 0,
         "cushion_adjusted": 0.0,
         "outplayed_by": 0,
@@ -56,16 +56,16 @@
         "week_a": 113.92,
         "week_b": 144.56,
         "total": 258.48,
-        "above_chop": 14.96,
+        "above_chop": 12.36,
         "needs": null,
         "pending": 0,
-        "cushion_adjusted": 14.96,
+        "cushion_adjusted": 12.36,
         "outplayed_by": 0,
         "zone": {
-          "key": "watch",
-          "label": "LOOKING OVER YOUR SHOULDER",
-          "emoji": "\ud83d\udc40",
-          "color": "yellow"
+          "key": "safe",
+          "label": "LOOKING SAFE",
+          "emoji": "\ud83d\ude0e",
+          "color": "green"
         }
       },
       {
@@ -73,12 +73,12 @@
         "roster_id": 7,
         "team": "peeyush",
         "week_a": 138.38,
-        "week_b": 129.96,
-        "total": 268.34,
-        "above_chop": 24.82,
+        "week_b": 153.08,
+        "total": 291.46,
+        "above_chop": 45.34,
         "needs": null,
         "pending": 0,
-        "cushion_adjusted": 24.82,
+        "cushion_adjusted": 45.34,
         "outplayed_by": 0,
         "zone": {
           "key": "safe",
