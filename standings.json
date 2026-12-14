@@ -3,7 +3,7 @@
     "league_name": "\ud83e\ude93 Once Upon a Time in Columbus",
     "season": "2026",
     "total_rosters": 8,
-    "generated_at": "2026-12-14T01:00:23+00:00"
+    "generated_at": "2026-12-14T01:30:20+00:00"
   },
   "board": {
     "phase": "chop",
@@ -17,10 +17,10 @@
     "window_over": false,
     "clock_phase": "B_SUN",
     "bands": [
-      12.9,
-      25.9
+      13.0,
+      26.0
     ],
-    "spread": 51.8,
+    "spread": 51.96,
     "teams_scored": 3,
     "pending_known": true,
     "holding": false,
@@ -28,18 +28,18 @@
     "chopped_team": null,
     "labels_live": true,
     "safety_line": 232.32,
-    "lowest": 206.68,
+    "lowest": 206.52,
     "rows": [
       {
         "rank": 1,
         "roster_id": 7,
         "team": "peeyush",
         "week_a": 138.38,
-        "week_b": 68.3,
-        "total": 206.68,
+        "week_b": 68.14,
+        "total": 206.52,
         "above_chop": 0.0,
-        "needs": 25.64,
-        "pending": 3,
+        "needs": 25.8,
+        "pending": 1,
         "cushion_adjusted": 0.0,
         "outplayed_by": 0,
         "zone": {
@@ -56,15 +56,15 @@
         "week_a": 125.14,
         "week_b": 107.18,
         "total": 232.32,
-        "above_chop": 25.64,
+        "above_chop": 25.8,
         "needs": null,
         "pending": 1,
-        "cushion_adjusted": 1.64,
-        "outplayed_by": 2,
+        "cushion_adjusted": 25.8,
+        "outplayed_by": 0,
         "zone": {
-          "key": "danger",
-          "label": "DANGER ZONE",
-          "emoji": "\ud83d\ude30",
+          "key": "watch",
+          "label": "LOOKING OVER YOUR SHOULDER",
+          "emoji": "\ud83d\udc40",
           "color": "yellow"
         }
       },
@@ -75,10 +75,10 @@
         "week_a": 113.92,
         "week_b": 144.56,
         "total": 258.48,
-        "above_chop": 51.8,
+        "above_chop": 51.96,
         "needs": null,
         "pending": 0,
-        "cushion_adjusted": 39.8,
+        "cushion_adjusted": 39.96,
         "outplayed_by": 1,
         "zone": {
           "key": "safe",
