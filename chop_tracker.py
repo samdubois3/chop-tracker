@@ -602,6 +602,19 @@ def resolve(cache, league_id, current_week):
             active = window
             break
 
+    # A result is held on the board until Wednesday so the league actually sees
+    # what just happened instead of arriving at an empty next round. Worked out
+    # before the phase is chosen, because at both of the season's handovers the
+    # thing that just finished and the thing that comes next are different
+    # phases - and the next one used to win, silently swallowing the result.
+    hold = in_hold_period()
+    holding_chop = bool(
+        just_closed and hold and current_week == just_closed["window"][1] + 1
+    )
+    holding_gulag = bool(
+        active is None and hold and current_week == GULAG_WEEK + 1
+    )
+
     # Past all six chop windows: two survivors, then the Gulag, then the final.
     phase = "chop"
     if active is None:
@@ -611,23 +624,28 @@ def resolve(cache, league_id, current_week):
             if gulag:
                 if gulag["warning"]:
                     warnings.append(f"W{GULAG_WEEK}: {gulag['warning']}")
-                # The one place in this whole format where the survivor set
-                # GROWS rather than shrinking.
-                survivors = survivors | {gulag["winner"]}
                 titles[gulag["winner"]] = TITLE_REVOLUTIONARY
-            phase = "championship"
+                if not holding_gulag:
+                    # The one place in this whole format where the survivor set
+                    # GROWS rather than shrinking. Deferred while the Gulag
+                    # result is still on the board, so "sitting this one out"
+                    # keeps naming the two incumbents and not three teams.
+                    survivors = survivors | {gulag["winner"]}
+            phase = "gulag" if holding_gulag else "championship"
         else:
             phase = "gulag"
 
-    # Hold on the window that just closed rather than jumping to the next one.
-    # Only in the week straight after it ended, and only until Wednesday.
     holding = False
-    if just_closed and in_hold_period() and phase == "chop":
-        a, b = just_closed["window"]
-        if current_week == b + 1:
-            active = just_closed["window"]
-            survivors = just_closed["survivors_before"]
-            holding = True
+    if holding_chop:
+        # Covers the SIXTH chop too. That one closes straight into the Gulag,
+        # so without this the window that decides the final two would be the
+        # only chop of the season never announced.
+        active = just_closed["window"]
+        survivors = just_closed["survivors_before"]
+        phase = "chop"
+        holding = True
+    elif holding_gulag:
+        holding = True
 
     return {
         "names": names,
