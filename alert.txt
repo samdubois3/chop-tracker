@@ -1,9 +1,9 @@
 🪓 Weeks 13+14 · 3 alive
-as of Sun 9:00pm ET
+as of Sun 9:30pm ET
 
-GUILLOTINE  peeyush  223.46
-   needs 11.16 to pass Bayou Bengals
+GUILLOTINE  peeyush  228.20
+   needs 6.42 to pass Bayou Bengals
 
-DANGER  Bayou Bengals  234.62  (+11.16)
+DANGER  Bayou Bengals  234.62  (+6.42)
 
 Board → https://samdubois3.github.io/chop-tracker/

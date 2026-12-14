@@ -3,7 +3,7 @@
     "league_name": "\ud83e\ude93 Once Upon a Time in Columbus",
     "season": "2026",
     "total_rosters": 8,
-    "generated_at": "2026-12-14T02:00:19+00:00"
+    "generated_at": "2026-12-14T02:30:19+00:00"
   },
   "board": {
     "phase": "chop",
@@ -20,7 +20,7 @@
       12.0,
       24.0
     ],
-    "spread": 35.02,
+    "spread": 30.28,
     "teams_scored": 3,
     "pending_known": true,
     "holding": false,
@@ -28,17 +28,17 @@
     "chopped_team": null,
     "labels_live": true,
     "safety_line": 234.62,
-    "lowest": 223.46,
+    "lowest": 228.2,
     "rows": [
       {
         "rank": 1,
         "roster_id": 7,
         "team": "peeyush",
         "week_a": 138.38,
-        "week_b": 85.08,
-        "total": 223.46,
+        "week_b": 89.82,
+        "total": 228.2,
         "above_chop": 0.0,
-        "needs": 11.16,
+        "needs": 6.42,
         "pending": 0,
         "cushion_adjusted": 0.0,
         "outplayed_by": 0,
@@ -56,10 +56,10 @@
         "week_a": 125.14,
         "week_b": 109.48,
         "total": 234.62,
-        "above_chop": 11.16,
+        "above_chop": 6.42,
         "needs": null,
         "pending": 0,
-        "cushion_adjusted": 11.16,
+        "cushion_adjusted": 6.42,
         "outplayed_by": 0,
         "zone": {
           "key": "danger",
@@ -75,10 +75,10 @@
         "week_a": 113.92,
         "week_b": 144.56,
         "total": 258.48,
-        "above_chop": 35.02,
+        "above_chop": 30.28,
         "needs": null,
         "pending": 0,
-        "cushion_adjusted": 35.02,
+        "cushion_adjusted": 30.28,
         "outplayed_by": 0,
         "zone": {
           "key": "safe",
