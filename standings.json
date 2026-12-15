@@ -3,7 +3,7 @@
     "league_name": "\ud83e\ude93 Once Upon a Time in Columbus",
     "season": "2026",
     "total_rosters": 8,
-    "generated_at": "2026-12-15T05:00:41+00:00"
+    "generated_at": "2026-12-15T05:30:25+00:00"
   },
   "board": {
     "phase": "chop",
@@ -12,9 +12,9 @@
       14
     ],
     "is_final": false,
-    "current_week": 14,
+    "current_week": 15,
     "week_a_done": true,
-    "window_over": false,
+    "window_over": true,
     "clock_phase": "B_PRE",
     "bands": [
       20.5,
@@ -22,10 +22,10 @@
     ],
     "spread": 51.3,
     "teams_scored": 3,
-    "pending_known": true,
-    "holding": false,
-    "chopped_roster_id": null,
-    "chopped_team": null,
+    "pending_known": false,
+    "holding": true,
+    "chopped_roster_id": 4,
+    "chopped_team": "Bayou Bengals",
     "labels_live": true,
     "safety_line": 258.48,
     "lowest": 246.12,
@@ -39,12 +39,12 @@
         "total": 246.12,
         "above_chop": 0.0,
         "needs": 12.36,
-        "pending": 0,
+        "pending": null,
         "cushion_adjusted": 0.0,
         "outplayed_by": 0,
         "zone": {
-          "key": "guillotine",
-          "label": "IN LINE FOR THE GUILLOTINE",
+          "key": "chopped",
+          "label": "CHOPPED",
           "emoji": "\ud83e\ude93",
           "color": "red"
         }
@@ -58,14 +58,14 @@
         "total": 258.48,
         "above_chop": 12.36,
         "needs": null,
-        "pending": 0,
+        "pending": null,
         "cushion_adjusted": 12.36,
         "outplayed_by": 0,
         "zone": {
-          "key": "danger",
-          "label": "DANGER ZONE",
-          "emoji": "\ud83d\ude30",
-          "color": "yellow"
+          "key": "survived",
+          "label": "SURVIVED",
+          "emoji": "\u2705",
+          "color": "green"
         }
       },
       {
@@ -77,13 +77,13 @@
         "total": 297.42,
         "above_chop": 51.3,
         "needs": null,
-        "pending": 0,
+        "pending": null,
         "cushion_adjusted": 51.3,
         "outplayed_by": 0,
         "zone": {
-          "key": "safe",
-          "label": "LOOKING SAFE",
-          "emoji": "\ud83d\ude0e",
+          "key": "survived",
+          "label": "SURVIVED",
+          "emoji": "\u2705",
           "color": "green"
         }
       }
@@ -178,6 +178,21 @@
       "chopped": 6,
       "champion": null,
       "chopped_name": "kanaad",
+      "champion_name": null
+    },
+    {
+      "window": [
+        13,
+        14
+      ],
+      "totals": {
+        "3": 258.48,
+        "4": 246.12,
+        "7": 297.42
+      },
+      "chopped": 4,
+      "champion": null,
+      "chopped_name": "Bayou Bengals",
       "champion_name": null
     }
   ]
