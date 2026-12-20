@@ -2,11 +2,11 @@
 
 | # | Team | W15 | Behind |
 |---|------|----:|-------:|
-| 1 | ⚔️ L’Incorruptible Offense | **71.48** | — |
-| 2 | ⛓️ Go Blue | **51.64** | -19.84 |
-| 3 | ⛓️ Bayou Bengals | **47.14** | -24.34 |
-| 4 | ⛓️ legend4ever | **38.70** | -32.78 |
-| 5 | ⛓️ kanaad | **17.42** | -54.06 |
-| 6 | ⛓️ shreym | **0.00** | -71.48 |
+| 1 | ⚔️ L’Incorruptible Offense | **78.88** | — |
+| 2 | ⛓️ Go Blue | **61.02** | -17.86 |
+| 3 | ⛓️ Bayou Bengals | **51.14** | -27.74 |
+| 4 | ⛓️ legend4ever | **46.32** | -32.56 |
+| 5 | ⛓️ kanaad | **19.90** | -58.98 |
+| 6 | ⛓️ shreym | **0.00** | -78.88 |
 
 _Sitting this one out: peeyush (Marie Antoinette) · sgupta18 (Louis XVI)._
