@@ -3,7 +3,7 @@
     "league_name": "\ud83e\ude93 Once Upon a Time in Columbus",
     "season": "2026",
     "total_rosters": 8,
-    "generated_at": "2026-12-21T04:00:38+00:00"
+    "generated_at": "2026-12-21T04:30:18+00:00"
   },
   "board": {
     "phase": "gulag",
@@ -15,7 +15,7 @@
     "current_week": 15,
     "week_a_done": false,
     "window_over": false,
-    "clock_phase": "B_SUN",
+    "clock_phase": "B_LATE",
     "bands": null,
     "spread": 136.78,
     "teams_scored": 5,
@@ -65,13 +65,13 @@
         "rank": 2,
         "roster_id": 4,
         "team": "Bayou Bengals",
-        "week_a": 107.74,
+        "week_a": 117.74,
         "week_b": 0.0,
-        "total": 107.74,
-        "above_chop": 29.04,
-        "needs": 29.04,
+        "total": 117.74,
+        "above_chop": 19.04,
+        "needs": 19.04,
         "pending": 0,
-        "cushion_adjusted": 29.04,
+        "cushion_adjusted": 19.04,
         "outplayed_by": 0,
         "title": null,
         "zone": {
