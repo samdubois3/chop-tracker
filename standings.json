@@ -3,88 +3,162 @@
     "league_name": "\ud83e\ude93 Once Upon a Time in Columbus",
     "season": "2026",
     "total_rosters": 8,
-    "generated_at": "2026-12-22T05:00:23+00:00"
+    "generated_at": "2026-12-22T05:30:17+00:00"
   },
   "board": {
-    "phase": "chop",
+    "phase": "gulag",
     "window": [
-      13,
-      14
+      15,
+      15
     ],
     "is_final": false,
-    "current_week": 15,
+    "current_week": 16,
     "week_a_done": true,
     "window_over": true,
     "clock_phase": "B_PRE",
-    "bands": [
-      20.5,
-      36.0
-    ],
-    "spread": 51.3,
-    "teams_scored": 3,
-    "pending_known": false,
-    "holding": true,
-    "chopped_roster_id": 4,
-    "chopped_team": "Bayou Bengals",
+    "bands": null,
+    "spread": 142.78,
+    "teams_scored": 5,
     "labels_live": true,
-    "safety_line": 258.48,
-    "lowest": 246.12,
+    "pending_known": false,
+    "holding": false,
+    "chopped_roster_id": null,
+    "chopped_team": null,
+    "safety_line": null,
+    "lowest": 0.0,
+    "winner_roster_id": 1,
+    "winner_team": "L\u2019Incorruptible Offense",
+    "exempt": [
+      {
+        "roster_id": 7,
+        "team": "peeyush",
+        "title": "Marie Antoinette"
+      },
+      {
+        "roster_id": 3,
+        "team": "sgupta18",
+        "title": "Louis XVI"
+      }
+    ],
     "rows": [
       {
         "rank": 1,
-        "roster_id": 4,
-        "team": "Bayou Bengals",
-        "week_a": 125.14,
-        "week_b": 120.98,
-        "total": 246.12,
+        "roster_id": 1,
+        "team": "L\u2019Incorruptible Offense",
+        "week_a": 142.78,
+        "week_b": 0.0,
+        "total": 142.78,
         "above_chop": 0.0,
-        "needs": 12.36,
+        "needs": null,
         "pending": null,
         "cushion_adjusted": 0.0,
         "outplayed_by": 0,
+        "title": "Robespierre",
         "zone": {
-          "key": "chopped",
-          "label": "CHOPPED",
+          "key": "robespierre",
+          "label": "ROBESPIERRE \u2014 ADVANCES",
+          "emoji": "\u2694\ufe0f",
+          "color": "green"
+        }
+      },
+      {
+        "rank": 2,
+        "roster_id": 4,
+        "team": "Bayou Bengals",
+        "week_a": 117.74,
+        "week_b": 0.0,
+        "total": 117.74,
+        "above_chop": 25.04,
+        "needs": 25.04,
+        "pending": null,
+        "cushion_adjusted": 25.04,
+        "outplayed_by": 0,
+        "title": null,
+        "zone": {
+          "key": "guillotine",
+          "label": "IN LINE FOR THE GUILLOTINE",
           "emoji": "\ud83e\ude93",
           "color": "red"
         }
       },
       {
-        "rank": 2,
-        "roster_id": 3,
-        "team": "sgupta18",
-        "week_a": 113.92,
-        "week_b": 144.56,
-        "total": 258.48,
-        "above_chop": 12.36,
-        "needs": null,
+        "rank": 3,
+        "roster_id": 8,
+        "team": "legend4ever",
+        "week_a": 92.0,
+        "week_b": 0.0,
+        "total": 92.0,
+        "above_chop": 50.78,
+        "needs": 50.78,
         "pending": null,
-        "cushion_adjusted": 12.36,
+        "cushion_adjusted": 50.78,
         "outplayed_by": 0,
+        "title": null,
         "zone": {
-          "key": "survived",
-          "label": "SURVIVED",
-          "emoji": "\u2705",
-          "color": "green"
+          "key": "guillotine",
+          "label": "IN LINE FOR THE GUILLOTINE",
+          "emoji": "\ud83e\ude93",
+          "color": "red"
         }
       },
       {
-        "rank": 3,
-        "roster_id": 7,
-        "team": "peeyush",
-        "week_a": 138.38,
-        "week_b": 159.04,
-        "total": 297.42,
-        "above_chop": 51.3,
-        "needs": null,
+        "rank": 4,
+        "roster_id": 2,
+        "team": "Go Blue",
+        "week_a": 87.18,
+        "week_b": 0.0,
+        "total": 87.18,
+        "above_chop": 55.6,
+        "needs": 55.6,
         "pending": null,
-        "cushion_adjusted": 51.3,
+        "cushion_adjusted": 55.6,
         "outplayed_by": 0,
+        "title": null,
         "zone": {
-          "key": "survived",
-          "label": "SURVIVED",
-          "emoji": "\u2705",
-          "color": "green"
+          "key": "guillotine",
+          "label": "IN LINE FOR THE GUILLOTINE",
+          "emoji": "\ud83e\ude93",
+          "color": "red"
+        }
+      },
+      {
+        "rank": 5,
+        "roster_id": 6,
+        "team": "kanaad",
+        "week_a": 70.3,
+        "week_b": 0.0,
+        "total": 70.3,
+        "above_chop": 72.48,
+        "needs": 72.48,
+        "pending": null,
+        "cushion_adjusted": 72.48,
+        "outplayed_by": 0,
+        "title": null,
+        "zone": {
+          "key": "guillotine",
+          "label": "IN LINE FOR THE GUILLOTINE",
+          "emoji": "\ud83e\ude93",
+          "color": "red"
+        }
+      },
+      {
+        "rank": 6,
+        "roster_id": 5,
+        "team": "shreym",
+        "week_a": 0.0,
+        "week_b": 0.0,
+        "total": 0.0,
+        "above_chop": 142.78,
+        "needs": 142.78,
+        "pending": null,
+        "cushion_adjusted": 142.78,
+        "outplayed_by": 0,
+        "title": null,
+        "zone": {
+          "key": "guillotine",
+          "label": "IN LINE FOR THE GUILLOTINE",
+          "emoji": "\ud83e\ude93",
+          "color": "red"
         }
       }
     ]

@@ -1,13 +1,14 @@
-**FINAL — Weeks 13+14**
+**⚔️ THE GULAG — Week 15** · 6 revived · highest score advances
 
-| # | Team | W13 | W14 | Total | Cushion |
-|---|------|----:|----:|------:|--------:|
-| 1 | 🪓 Bayou Bengals | 125.14 | 120.98 | **246.12** | — |
-| 2 | ✅ sgupta18 | 113.92 | 144.56 | **258.48** | +12.36 |
-| 3 | ✅ peeyush | 138.38 | 159.04 | **297.42** | +51.30 |
+| # | Team | W15 | Behind |
+|---|------|----:|-------:|
+| 1 | ⚔️ L’Incorruptible Offense | **142.78** | — |
+| 2 | 🪓 Bayou Bengals | **117.74** | -25.04 |
+| 3 | 🪓 legend4ever | **92.00** | -50.78 |
+| 4 | 🪓 Go Blue | **87.18** | -55.60 |
+| 5 | 🪓 kanaad | **70.30** | -72.48 |
+| 6 | 🪓 shreym | **0.00** | -142.78 |
 
-🪓 **Bayou Bengals is chopped.**
+_Sitting this one out: peeyush (Marie Antoinette) · sgupta18 (Louis XVI)._
 
-_Showing the closed window until Wednesday 3am ET. Stat corrections can still move this._
-
-_Chopped: W3-4: legend4ever · W5-6: shreym · W7-8: Go Blue · W9-10: L’Incorruptible Offense · W11-12: kanaad · W13-14: Bayou Bengals_
+⚔️ **L’Incorruptible Offense climbs out** and joins the final as Robespierre.
