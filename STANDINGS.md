@@ -4,6 +4,6 @@
 |---|------|-------|----:|----:|------:|------:|
 | 1 | 🏆 sgupta18 | Louis XVI | 118.98 | 0.00 | +10 | **128.98** |
 | 2 | ⏳ peeyush | Marie Antoinette | 113.84 | 0.00 | +10 | **123.84** |
-| 3 | ⏳ L’Incorruptible Offense | Robespierre | 83.70 | 0.00 | — | **83.70** |
+| 3 | ⏳ L’Incorruptible Offense | Robespierre | 84.50 | 0.00 | — | **84.50** |
 
 _The ancien regime carries +10 into the final._
