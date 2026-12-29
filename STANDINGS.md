@@ -2,8 +2,8 @@
 
 | # | Team | Title | W16 | W17 | Bonus | Total |
 |---|------|-------|----:|----:|------:|------:|
-| 1 | 🏆 sgupta18 | Louis XVI | 140.08 | 0.00 | +10 | **150.08** |
+| 1 | 🏆 sgupta18 | Louis XVI | 140.38 | 0.00 | +10 | **150.38** |
 | 2 | ⏳ peeyush | Marie Antoinette | 115.04 | 0.00 | +10 | **125.04** |
-| 3 | ⏳ L’Incorruptible Offense | Robespierre | 98.10 | 0.00 | — | **98.10** |
+| 3 | ⏳ L’Incorruptible Offense | Robespierre | 108.60 | 0.00 | — | **108.60** |
 
 _The ancien regime carries +10 into the final._
