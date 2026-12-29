@@ -1,9 +1,14 @@
-**👑 CHAMPIONSHIP — Weeks 16+17**
+**⚔️ THE GULAG — Week 15** · 6 revived · highest score advances
 
-| # | Team | Title | W16 | W17 | Bonus | Total |
-|---|------|-------|----:|----:|------:|------:|
-| 1 | 🏆 sgupta18 | Louis XVI | 140.38 | 0.00 | +10 | **150.38** |
-| 2 | ⏳ peeyush | Marie Antoinette | 115.04 | 0.00 | +10 | **125.04** |
-| 3 | ⏳ L’Incorruptible Offense | Robespierre | 113.50 | 0.00 | — | **113.50** |
+| # | Team | W15 | Behind |
+|---|------|----:|-------:|
+| 1 | ⚔️ L’Incorruptible Offense | **142.78** | — |
+| 2 | 🪓 Bayou Bengals | **117.74** | -25.04 |
+| 3 | 🪓 legend4ever | **92.00** | -50.78 |
+| 4 | 🪓 Go Blue | **87.18** | -55.60 |
+| 5 | 🪓 kanaad | **70.30** | -72.48 |
+| 6 | 🪓 shreym | **0.00** | -142.78 |
 
-_The ancien regime carries +10 into the final._
+_Sitting this one out: peeyush (Marie Antoinette) · sgupta18 (Louis XVI)._
+
+⚔️ **L’Incorruptible Offense climbs out** and joins the final as Robespierre.
